@@ -1,0 +1,8 @@
+node_modules/
+*.csv
+!tests/fixtures/*.csv
+lifeops-backup-*.json
+*.pem
+*.crx
+*.zip
+.DS_Store

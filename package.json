@@ -1,0 +1,10 @@
+{
+  "name": "lifeops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Panel personal: objetivos, empleo, finanzas y GitHub.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

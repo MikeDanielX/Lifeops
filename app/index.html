@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LifeOps</title>
+    <link rel="icon" href="../icons/icon32.png" />
+    <link rel="stylesheet" href="app.css" />
+    <script src="../vendor/chart.umd.js" defer></script>
+    <script src="../vendor/papaparse.min.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#/goals"><img src="../icons/icon32.png" alt="" width="24" height="24" />LifeOps</a>
+      <nav id="tabs" class="tabs" aria-label="Módulos"></nav>
+      <div class="bell-wrap">
+        <button id="bell" class="btn ghost" type="button" aria-expanded="false" aria-controls="alerts"></button>
+        <section id="alerts" class="alerts-panel" aria-label="Alertas" hidden></section>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </body>
+</html>

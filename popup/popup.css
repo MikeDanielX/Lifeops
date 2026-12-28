@@ -1,0 +1,4 @@
+body { width: 400px; background: var(--surface); }
+#popup { padding: 16px; display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+#popup .grid-form { grid-template-columns: 1fr 1fr; gap: 10px; }
+#popup .btn.wide { width: 100%; }
